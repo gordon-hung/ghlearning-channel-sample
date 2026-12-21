@@ -1,6 +1,27 @@
 @ChannelSample.AppHost_HostAddress = http://localhost:5251
 
-GET {{ChannelSample.AppHost_HostAddress}}/weatherforecast/
+GET {{ChannelSample.AppHost_HostAddress}}/info
 Accept: application/json
+
+###
+
+POST {{ChannelSample.AppHost_HostAddress}}/api/singlechannel
+Content-Type: application/json
+
+{ "message": "hello single channel" }
+
+###
+
+POST {{ChannelSample.AppHost_HostAddress}}/api/multiplechannel/first
+Content-Type: application/json
+
+{ "message": "hello first channel" }
+
+###
+
+POST {{ChannelSample.AppHost_HostAddress}}/api/multiplechannel/second
+Content-Type: application/json
+
+{ "message": "hello second channel" }
 
 ###

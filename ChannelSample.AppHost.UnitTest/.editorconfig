@@ -1,0 +1,7 @@
+[*.cs]
+
+# CA2012: Use ValueTasks correctly
+dotnet_diagnostic.CA2012.severity = none
+
+# CA2007: Consider calling ConfigureAwait on the awaited task (not needed in tests)
+dotnet_diagnostic.CA2007.severity = none
